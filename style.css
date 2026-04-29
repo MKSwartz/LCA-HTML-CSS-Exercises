@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 50px;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  background: #333;
+  padding: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.blog-post {
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #2c3e50;
+  font-size: 24px;
+  text-align: center;
+  margin: 0 auto 20px auto;
+}
+
+h2 {
+  color: #2c3e50;
+  font-size: 20px;
+}
+
+a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
